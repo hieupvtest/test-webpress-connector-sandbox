@@ -1,0 +1,14 @@
+{
+  "name": "test-webpress-connector-sandbox",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A tiny Node project for testing the WebPress Agent Connector.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
